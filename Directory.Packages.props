@@ -6,11 +6,11 @@
     <PackageVersion Include="Microsoft.Extensions.Primitives" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Bcl.Memory" Version="11.0.1" />
     <PackageVersion Include="Polyfill" Version="12.1.0" />
-    <PackageVersion Include="Meziantou.Analyzer" Version="3.0.357" />
+    <PackageVersion Include="Meziantou.Analyzer" Version="3.0.362" />
   </ItemGroup>
   <ItemGroup>
     <PackageVersion Include="Bogus" Version="35.6.5" />
-    <PackageVersion Include="TUnit" Version="1.95.4" />
+    <PackageVersion Include="TUnit" Version="1.95.10" />
     <PackageVersion Include="BenchmarkDotNet" Version="0.15.8" />
   </ItemGroup>
 </Project>
